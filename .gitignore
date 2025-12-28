@@ -1,0 +1,105 @@
+logs/
+application-dev.properties
+application-local.properties
+# Application specific
+
+*.trace.db
+*.mv.db
+*.db
+# H2 Database
+
+.spring-boot-devtools.properties
+HELP.md
+# Spring Boot
+
+Thumbs.db
+ehthumbs.db
+.Trashes
+.Spotlight-V100
+._*
+.DS_Store?
+.DS_Store
+# OS
+
+.code-workspace
+.vscode/
+# VS Code
+
+/.nb-gradle/
+/nbdist/
+/dist/
+/nbbuild/
+/nbproject/private/
+# NetBeans
+
+.idea_modules/
+out/
+*.ipr
+*.iml
+*.iws
+.idea/
+# IntelliJ IDEA
+
+.recommenders
+.factorypath
+.metadata
+*.launch
+.externalToolBuilders/
+.recommenders
+.loadpath
+local.properties
+*~.nib
+*.swp
+*.bak
+*.tmp
+tmp/
+bin/
+.settings/
+.project
+.classpath
+# Eclipse
+
+.gradletasknamecache
+!gradle-wrapper.jar
+gradle-app.setting
+!src/**/build/
+**/build/
+.gradle
+# Gradle
+
+.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+buildNumber.properties
+dependency-reduced-pom.xml
+release.properties
+pom.xml.next
+pom.xml.versionsBackup
+pom.xml.releaseBackup
+pom.xml.tag
+target/
+# Maven
+
+replay_pid*
+hs_err_pid*
+# Virtual machine crash logs
+
+*.rar
+*.tar.gz
+*.zip
+*.ear
+*.nar
+*.war
+*.jar
+# Package Files
+
+.mtj.tmp/
+# Mobile Tools for Java (J2ME)
+
+*.ctxt
+# BlueJ files
+
+*.log
+# Log files
+
+*.class
+
